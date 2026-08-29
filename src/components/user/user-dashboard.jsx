@@ -26,9 +26,8 @@ function UserDashboard() {
       playlist: "Backend Mastery",
       time: "14:35",
       date: "2 days ago",
-      videos:
-       <iframe width="1059" height="595" src="https://www.youtube.com/embed/vnSgM-JbmpE?list=PLVlQHNRLflP9WTnqLr3pl1VJ5z0cVSPha"></iframe>,
-    },
+      image:
+          "https://images.unsplash.com/photo-1555066931-4365d14bab8c",   
     {
       title: "React UI Dashboard Project",
       category: "React",
