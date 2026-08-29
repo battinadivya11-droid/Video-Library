@@ -65,7 +65,7 @@ function VideoTutorialHome() {
 
   return (
     <div
-      className="min-vh-100 d-flex align-items-center justify-content-center"
+      className=" d-flex align-items-center justify-content-center"
       style={{
         background:
           "linear-gradient(135deg, #eef2ff 0%, #dbeafe 50%, #f5f3ff 100%)",
