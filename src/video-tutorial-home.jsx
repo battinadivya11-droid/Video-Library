@@ -240,7 +240,7 @@ function VideoTutorialHome() {
                 style={{
                   background:
                     "linear-gradient(rgba(124,58,237,0.4), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1498050108023-c5249f4df085') center/cover",
-                  minHeight: "720px",
+                  minHeight: "400px",
                 }}
               >
                 <div className="text-center text-white px-4">
