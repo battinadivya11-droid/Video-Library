@@ -27,7 +27,7 @@ function UserDashboard() {
       time: "14:35",
       date: "2 days ago",
       image:
-       <iframe width="1059" height="595" src="https://www.youtube.com/embed/vnSgM-JbmpE?list=PLVlQHNRLflP9WTnqLr3pl1VJ5z0cVSPha"></iframe>
+       <iframe width="1059" height="595" src="https://www.youtube.com/embed/vnSgM-JbmpE?list=PLVlQHNRLflP9WTnqLr3pl1VJ5z0cVSPha"></iframe>,
     },
     {
       title: "React UI Dashboard Project",
