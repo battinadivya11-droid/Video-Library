@@ -28,6 +28,7 @@ function UserDashboard() {
       date: "2 days ago",
       image:
          "https://images.unsplash.com/photo-1515879218367-8466d910aaa4", 
+    },
     {
       title: "React UI Dashboard Project",
       category: "React",
